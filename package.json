@@ -1,15 +1,15 @@
 {
   "name": "n8n-nodes-sample",
   "version": "0.1.0",
-  "description": "",
+  "description": "Sample n8n community nodes including a Shopify product integration",
   "keywords": [
     "n8n-community-node-package"
   ],
   "license": "MIT",
   "homepage": "",
   "author": {
-    "name": "",
-    "email": ""
+    "name": "S3Lab Tech",
+    "email": "dev@s3lab.tech"
   },
   "repository": {
     "type": "git",
@@ -34,11 +34,13 @@
     "n8nNodesApiVersion": 1,
     "credentials": [
       "dist/credentials/ExampleCredentialsApi.credentials.js",
-      "dist/credentials/HttpBinApi.credentials.js"
+      "dist/credentials/HttpBinApi.credentials.js",
+      "dist/credentials/ShopifyApi.credentials.js"
     ],
     "nodes": [
       "dist/nodes/ExampleNode/ExampleNode.node.js",
-      "dist/nodes/HttpBin/HttpBin.node.js"
+      "dist/nodes/HttpBin/HttpBin.node.js",
+      "dist/nodes/Shopify/Shopify.node.js"
     ]
   },
   "devDependencies": {
